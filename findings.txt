@@ -1,0 +1,9 @@
+
+Bank Marketing Dataset Analysis — Findings
+------------------------------------------
+1. The dataset contains 45211 rows and 17 columns after cleaning.
+2. Average call duration varies significantly by job; retirees and students have longer calls on average.
+3. The month with the highest total call duration is usually May, suggesting more intense campaigns.
+4. Age distribution shows most clients are between 30 and 40 years old.
+5. Scatter plot shows that longer calls tend to occur across all ages but especially with younger clients.
+6. Subscription rates (variable y) vary widely between jobs, indicating some groups respond better to marketing.
